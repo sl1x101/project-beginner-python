@@ -1,4 +1,3 @@
-# โปรแกรมเครื่อง
 from tkinter import *
 expr = ""
 
